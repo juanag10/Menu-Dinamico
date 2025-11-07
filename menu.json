@@ -1,0 +1,24 @@
+{
+  "menu": [
+    {
+      "nombre": "Inicio",
+      "enlace": "#inicio"
+    },
+    {
+      "nombre": "Servicios",
+      "enlace": "#servicios",
+      "submenus": [
+        { "nombre": "Desarrollo Web", "enlace": "#web" },
+        { "nombre": "Diseño Gráfico", "enlace": "#diseno" }
+      ]
+    },
+    {
+      "nombre": "Proyectos",
+      "enlace": "#proyectos"
+    },
+    {
+      "nombre": "Contacto",
+      "enlace": "#contacto"
+    }
+  ]
+}

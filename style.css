@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+nav {
+  background-color: #222;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+nav .logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+#menu li {
+  position: relative;
+}
+
+#menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 12px;
+  display: block;
+  transition: background 0.3s;
+}
+
+#menu a:hover {
+  background: #444;
+  border-radius: 5px;
+}
+
+/* Submenús */
+#menu li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #333;
+  padding: 10px 0;
+  list-style: none;
+  min-width: 150px;
+}
+
+#menu li:hover ul {
+  display: block;
+}
+
+#menu li ul li a {
+  padding: 8px 12px;
+}
+
+/* Botón móvil */
+#menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  color: #fff;
+  border: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+  #menu.show {
+    display: flex;
+    background: #222;
+  }
+  #menu-toggle {
+    display: block;
+  }
+}
+
+/* Formulario */
+.formulario {
+  background: #fff;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario input, .formulario button {
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.formulario button {
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background: #444;
+}
